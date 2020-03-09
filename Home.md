@@ -1,4 +1,4 @@
-Welcome to the gw2print wiki!
+Welcome to the gw2print wiki. Try it on this page!
 
 # h1 Heading
 
